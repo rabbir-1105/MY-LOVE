@@ -15,11 +15,11 @@ const LETTER = {
   closing: "Forever yours,",
   // Put your pictures in a "photos" folder, then fill in src, e.g. "photos/1.jpg".
   photos: [
-    { src: "photos/TM-1.JPG", caption: "ຄົນຊ້າຍກາຫຼໍ່ ຄົນຂວາກາງາມ" },
-    { src: "photos/TM-2.JPG", caption: "ຕອນນິເຂີນໆກັນຢູ່ ເປີດໂຕຄັ້ງແລກອ່ະເນາະ555" },
-    { src: "photos/TM-3.JPG", caption: "ບ່ະ!! ໂຄດເທ້ ຈໍລະເຂ້ຟາດຫາງເອົາໂລດ" },
-    { src: "photos/TM-4.JPG", caption: "ຜູ້ບ່າວລໍ້ຈັບມື5555 ເຂີນເດະ" },
-    { src: "photos/TM-5.JPG", caption: "ພາຜູ້ບ່າວໄປເລາະ ເລາະໄປເລາະມາລະກາ ຈຸໆ5555" }
+    { src: "photos/TM-1.jpg", caption: "ຄົນຊ້າຍກາຫຼໍ່ ຄົນຂວາກາງາມ" },
+    { src: "photos/TM-2.jpg", caption: "ຕອນນິເຂີນໆກັນຢູ່ ເປີດໂຕຄັ້ງແລກອ່ະເນາະ555" },
+    { src: "photos/TM-3.jpg", caption: "ບ່ະ!! ໂຄດເທ້ ຈໍລະເຂ້ຟາດຫາງເອົາໂລດ" },
+    { src: "photos/TM-4.jpg", caption: "ຜູ້ບ່າວລໍ້ຈັບມື5555 ເຂີນເດະ" },
+    { src: "photos/TM-5.jpg", caption: "ພາຜູ້ບ່າວໄປເລາະ ເລາະໄປເລາະມາລະກາ ຈຸໆ5555" }
   ]
 };
 // ============================================
