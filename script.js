@@ -209,9 +209,9 @@ document.querySelectorAll(".gift-art").forEach(art => {
 // Photos saved with the website: put files in "photos" and fill in src, e.g. "photos/flower-1.jpg".
 // The first one is the large photo in the middle.
 const FLOWER_PHOTOS = [
-  { src: "photos/TM-15.JPG", caption: "" }, { src: "photos/TM-7.JPG", caption: "" }, { src: "photos/TM-6.JPG", caption: "" },
-  { src: "photos/TM-11.JPG", caption: "" }, { src: "photos/TM-9.JPG", caption: "" }, { src: "photos/TM-10.JPG", caption: "" },
-  { src: "photos/TM-12.JPG", caption: "" }, { src: "photos/TM-14.JPG", caption: "" }, { src: "photos/TM-16.JPG", caption: "" }
+  { src: "photos/TM-15.jpg", caption: "" }, { src: "photos/TM-7.jpg", caption: "" }, { src: "photos/TM-6.jpg", caption: "" },
+  { src: "photos/TM-11.jpg", caption: "" }, { src: "photos/TM-9.jpg", caption: "" }, { src: "photos/TM-10.jpg", caption: "" },
+  { src: "photos/TM-12.jpg", caption: "" }, { src: "photos/TM-14.jpg", caption: "" }, { src: "photos/TM-16.jpg", caption: "" }
 ];
 const FLOWER_STORE = "flowerGallery.";
 const flowerGrid = document.getElementById("flowerGrid");
